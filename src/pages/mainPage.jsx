@@ -458,6 +458,39 @@ export default function MainPage() {
                 </p>
 
                 <div className="grid-2">
+
+                    {/* SohalBrothers */}
+
+                    <div className="card project-card reveal delay-1">
+                        <div className="project-card-content">
+                            <div className="project-location">
+                                <span className="flag"><span className="india-flag"></span></span>
+                                <span>India</span>
+                            </div>
+
+                            <span className="project-category">
+                                🤖 AI RAG Model + AI Chat 
+                            </span>
+
+                            <h3>SohalBrothers Tech</h3>
+
+                            <p>
+                                A Moderen Retrieval Augmented Generation (RAG) + AI Chat web application.
+                                Upload the document and leave the rest of the things on us, 
+                                You just chat with AI and ask question about your documents.
+                            </p>
+
+                            <a
+                                href="https://www.sohalbrothers.in/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="project-link"
+                            >
+                                Visit Website →
+                            </a>
+                        </div>
+                    </div>
+
                     {/* VSFrame */}
 
                     <div className="card project-card reveal delay-1">

@@ -1772,3 +1772,32 @@ footer strong {
         transform: none !important;
     }
 }
+
+
+
+
+.india-flag {
+    display: inline-block;
+    width: 20px;
+    height: 15px;
+    background: linear-gradient(
+      to bottom,
+      #FF9933 33.33%,
+      #FFFFFF 33.33% 66.66%,
+      #138808 66.66%
+    );
+    position: relative;
+  }
+  
+  .india-flag::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    border: 0.5px solid #000080;
+    border-radius: 50%;
+    top: 7px;
+    left: 9px;
+  }
+  
+  
